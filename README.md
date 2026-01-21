@@ -21,8 +21,8 @@ The CSV file is tab-separated with the following columns:
 
 Images can be accessed directly via GitHub raw URLs:
 ```
-https://raw.githubusercontent.com/Parth-browserstack/da11y-500-images/main/contextImages/{imageId}_context.jpg
-https://raw.githubusercontent.com/Parth-browserstack/da11y-500-images/main/baseImages/{imageId}_base.jpg
+https://raw.githubusercontent.com/Parth-browserstack/da11y-images-data/main/contextImages/{imageId}_context.jpg
+https://raw.githubusercontent.com/Parth-browserstack/da11y-images-data/main/baseImages/{imageId}_base.jpg
 ```
 
 ## Dataset Info
