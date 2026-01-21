@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Downloads
+download_recent_500.py
+out (3).csv
+failed_downloads.json
+
+# System
+.DS_Store
+*.swp
+*.swo
